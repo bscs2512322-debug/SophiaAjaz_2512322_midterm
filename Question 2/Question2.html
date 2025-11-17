@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .side-bar{
+            width: 50vh;
+            height: 90vh;
+            background-color: plum;
+            align-items: center;
+            display: flex;
+            flex-direction: column;
+        }
+        #toggle:checkbox~.side-bar{
+            display: none;
+        }  
+        .items{
+            color: black;
+        }
+        .items:hover{
+            background-color: blue;
+        }
+
+    </style>
+</head>
+<body>
+    <div>
+    <input type="checkbox"name="toggle"id="toggle">
+    <lable for="toggle">X</lable>
+    <label for="toggle">Y</label>
+    
+    <div class="side-bar"><p>
+        <h1>Sophia</h1>
+        <div class="items">
+        <li>paints</li>
+        <li>colors</li>
+        <li>pretty</li>
+        <li>brush</li>
+        <li>canvas</li></div>
+        </p>
+    </div>
+    </div>
+    
+</body>
+</html>

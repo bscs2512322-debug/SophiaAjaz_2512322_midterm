@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        body{
+            height: 100vh;
+            background-color: azure;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .profile-card{
+            width: 50vh;
+            height: 70vh;
+            background-color: beige;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            display: flex;
+            border-radius: 20px;
+        }
+        .img{
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 1px solid black;
+            align-items: center;
+            display: flex;
+            justify-content: center;
+            margin-top: 10%;
+            /*overflow hidden;*/
+        }
+        img{
+            width: 100%;
+            height: 100%;
+            border-radius:50%;
+            align-items: center;
+            justify-content: center;
+            display: flex;
+        }
+        .socials{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            background-color: plum;
+            margin-top: 5%;
+            width: 25%;
+            height: 5%;
+        }
+        .fa-meta:hover{
+            background-color: blue;
+        }
+        .fa-youtube:hover{
+            background-color: blue;
+        }
+        .fa-instagram:hover{
+            background-color: blue;
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-card">
+        <div class="img">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHxzM_e4qVtnPZttfPhbjcPssC78WndotRPg&s">
+        </div>
+        <div>
+            <p><h3>Name:Sophia Ajaz</h3>
+                <h3>Bio:Uni Student</h3>
+            <h3>Hobbies</h3>
+            <li>cooking</li>
+                <li>Drawing</li>
+                <li>painting</li>
+            </li>
+            </p>
+        </div>
+        <div class="socials">
+            <i class="fa-brands fa-meta"></i>
+            <i class="fa-brands fa-youtube"></i>
+            <i class="fa-brands fa-instagram"></i>
+        </div>
+    </div>
+</body>
+</html>
